@@ -1,0 +1,15 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+.Rhistory
+.RData
+docente/
+soluciones/
+validacion/
+*SOLUCION*
+*DOCENTE*
+*solution_log*
+*.smcl
+*.dta

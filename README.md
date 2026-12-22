@@ -1,0 +1,44 @@
+# Métodos Econométricos · MEDEPP
+
+Materiales de la edición 2026–2027 para estudiar evaluación de impacto mediante el caso HISP, un programa docente de subsidio de seguro de salud.
+
+Trabajaremos con R en Google Colab. Las prácticas combinan fundamentos matemáticos y estadísticos, estimación y conclusiones sobre el programa de salud.
+
+## Empezar
+
+1. Lee el [enunciado de la actividad HISP](practicas/Actividad_HISP.md).
+2. Abre el [notebook piloto de asignación aleatoria en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb).
+3. Guarda una copia en tu Drive, comprueba que el entorno es R y ejecuta las celdas desde el principio.
+4. Completa los cálculos y redacta una conclusión siguiendo la [guía de evaluación del programa](guia/Conclusiones_sobre_el_programa_HISP.md).
+
+El notebook descarga los datos necesarios y prepara los paquetes. No necesitas instalar R en tu ordenador.
+
+## Bloques
+
+| Bloque | Lectura del manual | Material disponible |
+|---|---|---|
+| Fundamentos | Capítulo 3 | Apoyo del manual y del notebook piloto. |
+| Asignación aleatoria | Capítulo 4 | [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). Piloto en revisión. |
+| Diferencias en diferencias | Capítulo 7 | Enunciado; notebook pendiente. |
+| Variables instrumentales | Capítulo 5 | Enunciado; notebook pendiente. |
+| Regresión discontinua | Capítulo 6 | Enunciado; notebook pendiente. |
+
+Consulta las [fuentes y el manual en español](fuentes/README.md).
+
+## Cómo trabajaremos
+
+Todos preparan el capítulo y responden las preguntas individuales. Un estudiante o pareja presenta la metodología; después se desarrolla formalmente y se empieza la práctica en clase. La práctica se termina en casa antes de la sesión de presentación, discusión y quiz individual.
+
+Las prácticas pueden realizarse en pareja. Ambos integrantes deben poder explicar el diseño, los cálculos y la recomendación sobre HISP.
+
+## GitHub y Moodle
+
+Este repositorio reúne los materiales y permite abrir los notebooks desde Colab. Moodle seguirá siendo la referencia para instrucciones de entrega, plazos y calificaciones.
+
+Guarda tu trabajo en una copia propia. Las soluciones docentes se distribuirán cuando corresponda.
+
+## Estado del piloto
+
+El piloto se ejecutó completo en R local y reproduce los análisis de referencia del manual. La comprobación dentro de una sesión autenticada de Colab sigue pendiente. Los enlaces permiten abrir el archivo preparado para R; antes de utilizarlo en clase se completará esa comprobación.
+
+[Instrucciones para trabajar en Colab](guia/Como_trabajar_en_Colab.md).

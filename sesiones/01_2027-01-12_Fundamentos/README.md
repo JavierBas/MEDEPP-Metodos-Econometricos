@@ -6,7 +6,7 @@ Estudiaremos cómo formular una pregunta causal sobre un seguro de salud, qué c
 
 ## Presentaciones
 
-Reutilizamos los PDF del año pasado con una selección reducida de diapositivas. Las fechas y la numeración impresas siguen siendo las del original; la fecha vigente es la de este índice. El profesor indicará las páginas que se trabajan en clase.
+Los PDF conservan la fecha de portada y los números impresos del curso anterior. Usa el contador del visor para localizar las páginas. En el modelo causal, las páginas 5 a 7 explican cómo pasar de los resultados potenciales a una diferencia de medias en R. La página 11 amplía la explicación del sesgo por variable omitida.
 
 - [Introducción a la evaluación de impacto (15 diapositivas)](presentacion/01_Introduccion_Fundamentos.pdf).
 - [Modelo causal de Rubin (13 diapositivas)](presentacion/02_Modelo_causal_Fundamentos.pdf).

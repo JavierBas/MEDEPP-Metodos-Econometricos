@@ -10,7 +10,7 @@ Consulta el [índice de las diez sesiones](sesiones/README.md). En cada carpeta 
 
 ## Empezar
 
-Para la primera clase, abre los [materiales de fundamentos](sesiones/01_2027-01-12_Fundamentos/README.md): las presentaciones reutilizadas del año pasado con los recortes aprobados, la hoja de trabajo de clase y el notebook R con seis expresiones que completar. Los datos de esos ejemplos son didácticos.
+Para la primera clase, abre los [materiales de fundamentos](sesiones/01_2027-01-12_Fundamentos/README.md): las dos presentaciones revisadas, la hoja de trabajo de clase y el notebook R con seis expresiones que completar. Los datos de esos ejemplos son didácticos.
 
 Para la actividad HISP:
 
@@ -25,7 +25,7 @@ El notebook descarga los datos necesarios y prepara los paquetes. No necesitas i
 
 | Bloque | Lectura del manual | Material disponible |
 |---|---|---|
-| Fundamentos | Capítulo 3 | [Dos PDF del año pasado, ejemplos, notebook y script R](sesiones/01_2027-01-12_Fundamentos/README.md). |
+| Fundamentos | Capítulo 3 | [Dos PDF revisados, ejemplos, notebook y script R](sesiones/01_2027-01-12_Fundamentos/README.md). |
 | Asignación aleatoria | Capítulo 4 | [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). Piloto en revisión. |
 | Diferencias en diferencias | Capítulo 7 | Enunciado; notebook pendiente. |
 | Variables instrumentales | Capítulo 5 | Enunciado; notebook pendiente. |

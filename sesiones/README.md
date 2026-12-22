@@ -4,7 +4,7 @@ Diez sesiones previstas, los martes de 10:00 a 12:00. Cada carpeta reúne los ma
 
 | Sesión | Fecha | Contenido | Estado |
 |---|---|---|---|
-| 01 | 2027-01-12 | [Fundamentos](01_2027-01-12_Fundamentos/README.md) | PDF recortados: 15 y 13 diapositivas. Páginas rojas eliminadas con aprobación; ejemplos y R disponibles. |
+| 01 | 2027-01-12 | [Fundamentos](01_2027-01-12_Fundamentos/README.md) | Presentaciones revisadas de 15 y 13 diapositivas. Ejemplos, notebook y script R disponibles. |
 | 02 | 2027-01-19 | [Asignación aleatoria: método](02_2027-01-19_Asignacion_aleatoria_metodo/README.md) | Notebook y script del piloto disponibles; presentación PDF pendiente. |
 | 03 | 2027-01-26 | [Asignación aleatoria: resultados](03_2027-01-26_Asignacion_aleatoria_resultados/README.md) | Notebook y script del piloto disponibles; presentación PDF pendiente. |
 | 04 | 2027-02-02 | [Diferencias en diferencias: método](04_2027-02-02_DiD_metodo/README.md) | Enunciado disponible; presentación PDF y notebook/script pendientes. |

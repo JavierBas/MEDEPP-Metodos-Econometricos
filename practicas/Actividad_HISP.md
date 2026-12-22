@@ -15,19 +15,12 @@ La recomendación debe tener en cuenta el diseño, la población estudiada y la 
 El notebook descarga evaluation.dta desde el repositorio del Banco Mundial. Este archivo contiene observaciones de hogares en baseline (round=0) y seguimiento (round=1). La unidad es un hogar en un periodo. La versión de referencia incluye un hogar observado solo en seguimiento; comprueba el número de hogares y observaciones de cada muestra. La descripción de variables acompaña a los datos.
 
 | Variable | Significado |
-
 | --- | --- |
-
 | health_expenditures | Gasto directo anual en salud, por persona, en dólares. |
-
 | household_identifier / locality_identifier | Identificadores del hogar y de su localidad. |
-
 | treatment_locality / eligible | Localidad asignada al programa y hogar que cumple la regla de elegibilidad. |
-
 | enrolled | Clasifica los hogares según su inscripción en el escenario principal. En baseline identifica a quienes participarán después. |
-
 | promotion_locality / enrolled_rp | Promoción aleatoria e inscripción voluntaria en el escenario alternativo de IV. |
-
 | poverty_index | Índice utilizado para la regla de elegibilidad del bloque de RD. |
 
 ## Trabajo y entrega

@@ -4,6 +4,10 @@ Materiales de la edición 2026–2027 para estudiar evaluación de impacto media
 
 Trabajaremos con R en Google Colab. Las prácticas combinan fundamentos matemáticos y estadísticos, estimación y conclusiones sobre el programa de salud.
 
+## Materiales por sesión
+
+Consulta el [índice de las diez sesiones](sesiones/README.md). En cada carpeta encontrarás los materiales disponibles y el estado de la presentación PDF y la práctica.
+
 ## Empezar
 
 1. Lee el [enunciado de la actividad HISP](practicas/Actividad_HISP.md).
@@ -36,6 +40,12 @@ Las prácticas pueden realizarse en pareja. Ambos integrantes deben poder explic
 Este repositorio reúne los materiales y permite abrir los notebooks desde Colab. Moodle seguirá siendo la referencia para instrucciones de entrega, plazos y calificaciones.
 
 Guarda tu trabajo en una copia propia. Las soluciones docentes se distribuirán cuando corresponda.
+
+## Qué programa el alumno
+
+El notebook distingue código suministrado y tareas T1–T6. Debes escribir doce expresiones principales: seis cálculos de medias o diferencias, cuatro llamadas de regresión y los dos límites de un intervalo. El contraste del umbral es opcional. Las funciones auxiliares se proporcionan comentadas y no se piden como ejercicio de programación.
+
+[Script R del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.R).
 
 ## Estado del piloto
 

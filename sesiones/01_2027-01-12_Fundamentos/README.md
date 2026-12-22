@@ -6,10 +6,10 @@ Estudiaremos cómo formular una pregunta causal sobre un seguro de salud, qué c
 
 ## Presentaciones
 
-Reutilizamos los PDF del año pasado, sin cambios. Las fechas impresas pertenecen al curso anterior; la fecha vigente es la de este índice. El profesor indicará las páginas que se trabajan en clase.
+Reutilizamos los PDF del año pasado con una selección reducida de diapositivas. Las fechas y la numeración impresas siguen siendo las del original; la fecha vigente es la de este índice. El profesor indicará las páginas que se trabajan en clase.
 
-- [Introducción a la evaluación de impacto (26 páginas)](presentacion/01_Introduccion_2025-26.pdf).
-- [Modelo causal de Rubin (17 páginas)](presentacion/02_Modelo_causal_2025-26.pdf).
+- [Introducción a la evaluación de impacto (15 diapositivas)](presentacion/01_Introduccion_Fundamentos.pdf).
+- [Modelo causal de Rubin (13 diapositivas)](presentacion/02_Modelo_causal_Fundamentos.pdf).
 
 ## Ejemplos y práctica en R
 
@@ -18,7 +18,7 @@ Reutilizamos los PDF del año pasado, sin cambios. Las fechas impresas pertenece
 - [Notebook](practica/Fundamentos_ALUMNOS.ipynb) y [script R comentado](practica/Fundamentos_ALUMNOS.R).
 - [Instrucciones de uso y datos](practica/LEEME.md).
 
-El ejemplo B se resuelve en clase. En el ejemplo C completaréis **seis expresiones de R** y una conclusión sobre el programa de salud. El notebook proporciona comentarios, las fórmulas y las derivaciones de apoyo. No requiere instalar paquetes ni descargar datos.
+El enunciado es una hoja de trabajo para seguir los ejemplos y responder a las preguntas durante la clase. El ejemplo B se resuelve en clase. En el ejemplo C completaréis **seis expresiones de R** y una conclusión sobre el programa de salud. El notebook proporciona comentarios, las fórmulas y las derivaciones de apoyo. No requiere instalar paquetes ni descargar datos.
 
 Los datos de A, B y C son inventados para la docencia. La réplica HISP con los datos del manual comienza en el siguiente bloque. Las conclusiones deben expresar el efecto y sus unidades, la incertidumbre, los supuestos, la población de interés y lo que falta para recomendar una ampliación.
 

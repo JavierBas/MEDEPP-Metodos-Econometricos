@@ -10,7 +10,7 @@ Consulta el [índice de las diez sesiones](sesiones/README.md). En cada carpeta 
 
 ## Empezar
 
-Para la primera clase, abre los [materiales de fundamentos](sesiones/01_2027-01-12_Fundamentos/README.md): las presentaciones reutilizadas del año pasado, el enunciado y el notebook R con seis expresiones que completar. Los datos de esos ejemplos son didácticos.
+Para la primera clase, abre los [materiales de fundamentos](sesiones/01_2027-01-12_Fundamentos/README.md): las presentaciones reutilizadas del año pasado con los recortes aprobados, la hoja de trabajo de clase y el notebook R con seis expresiones que completar. Los datos de esos ejemplos son didácticos.
 
 Para la actividad HISP:
 

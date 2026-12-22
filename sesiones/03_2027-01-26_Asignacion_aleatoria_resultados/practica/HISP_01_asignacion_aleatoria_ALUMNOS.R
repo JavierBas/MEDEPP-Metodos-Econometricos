@@ -16,6 +16,34 @@ options(hisp.tablas_html = FALSE)
 
 # 1. Lectura y preparación individual
 
+# 1.1. Sorteo en clase con siete localidades ficticias
+
+# EJEMPLO FICTICIO. Cada letra representa una localidad del mismo tamaño.
+# Teclea las tres letras que han salido en el sorteo. A, B y C son un ejemplo.
+elegidas <- c("A", "B", "C")
+# El nombre de cada número indica a qué localidad pertenece el gasto.
+sin_programa <- c(A = 8, B = 10, C = 12, D = 14, E = 16, F = 18, G = 20)
+# names() lee las letras. %in% devuelve TRUE para las tres que hemos elegido.
+asignada <- names(sin_programa) %in% elegidas
+# Comprobamos que hay tres letras distintas y válidas.
+stopifnot(length(elegidas) == 3, sum(asignada) == 3)
+# Restar 4 cuando la localidad recibe el programa imita el efecto supuesto.
+observado <- sin_programa - 4 * asignada
+# Los corchetes filtran localidades. !asignada selecciona las otras cuatro.
+brecha_inicial <- mean(sin_programa[asignada]) - mean(sin_programa[!asignada])
+brecha_final <- mean(observado[asignada]) - mean(observado[!asignada])
+cat("Diferencia inicial:", brecha_inicial, "  Diferencia final:", brecha_final, "\n")
+
+# Comprobación suministrada. combn() enumera todos los grupos de tres.
+# Cada columna es un sorteo. colMeans() obtiene la media de cada terna.
+ternas <- combn(sin_programa, 3)
+media_tratadas <- colMeans(ternas) - 4
+# Quitamos del total las tres elegidas y dividimos entre los cuatro controles.
+media_controles <- (sum(sin_programa) - colSums(ternas)) / 4
+efectos_sorteo <- media_tratadas - media_controles
+cat("Sorteos posibles:", length(efectos_sorteo),
+    "  Promedio de las diferencias finales:", mean(efectos_sorteo), "\n")
+
 # 2. El caso, la pregunta y las variables
 
 # 2.1. Preparar R
@@ -189,7 +217,7 @@ tabla_muestra <- as.data.frame(with(datos, table(round, treatment_locality, elig
 names(tabla_muestra) <- c("Periodo", "Localidad_con_programa", "Elegible", "Hogares")
 mostrar(tabla_muestra, 0)
 
-# 3. Fundamento: qué identifica la asignación aleatoria
+# 3. Fundamento de la asignación aleatoria
 
 # 3.1. Por qué la diferencia de medias coincide con MCO
 
@@ -225,7 +253,7 @@ stopifnot(abs(coef(modelo_ad_simple)["round"] - medias_ad$diferencia) < 1e-10)
 muestra_in <- subset(datos, treatment_locality == 1 & round == 1)
 
 # Sustituye NA_real_ por las dos medias y su diferencia.
-# Ejemplo de sintaxis: mean(muestra_in$health_expenditures[muestra_in$enrolled == 1])
+# Ejemplo de sintaxis: mean(tabla$variable[tabla$grupo == 1])
 media_inscritos <- NA_real_
 media_no_inscritos <- NA_real_
 diferencia_in <- NA_real_
@@ -233,7 +261,7 @@ diferencia_in <- NA_real_
 mostrar(data.frame(Inscritos = media_inscritos, No_inscritos = media_no_inscritos,
                    Diferencia = diferencia_in))
 
-# T2 · TU TURNO: sustituye NULL por las dos llamadas a lm().
+# T2 · Escribe las dos llamadas a lm(). Deja res_in <- NULL como está.
 # En la regresión simple, Y es health_expenditures y B es enrolled.
 # Con controles, usa reformulate(c("enrolled", controles), "health_expenditures").
 modelo_in_simple <- NULL
@@ -249,8 +277,7 @@ if (!is.null(modelo_in_simple) && !is.null(modelo_in_controles)) {
     resultado_agrupado(modelo_in_controles, muestra_in, "enrolled", "Inscritos: controles"))
   mostrar(medias_in[c("n0", "n1", "media0", "media1", "diferencia", "ee", "t")])
   mostrar(res_in[c("modelo", "N", "localidades", "efecto", "ee", "li95", "ls95")])
-} else cat("Pendiente: completa las dos regresiones de inscritos y no inscritos.
-")
+} else cat("Pendiente: completa las dos regresiones de inscritos y no inscritos.\n")
 
 # 6. Balance en la línea de base
 
@@ -286,7 +313,7 @@ efecto_medias <- NA_real_
 mostrar(data.frame(Tratamiento = media_tratamiento, Comparacion = media_comparacion,
                    Efecto = efecto_medias))
 
-# T4 · TU TURNO: completa las dos regresiones. Conserva los once controles.
+# T4 · Completa las dos regresiones. Deja res_rct <- NULL como está.
 # Simple: health_expenditures ~ treatment_locality.
 # Con controles: reformulate(c("treatment_locality", controles), "health_expenditures").
 modelo_rct_simple <- NULL
@@ -304,12 +331,12 @@ if (!is.null(modelo_rct_simple) && !is.null(modelo_rct_controles)) {
   if (!is.na(efecto_medias))
     cat("Diferencia entre MCO simple y cálculo de medias:",
         unname(coef(modelo_rct_simple)["treatment_locality"]) - efecto_medias, "\n")
-} else cat("Pendiente: completa las dos regresiones experimentales.
-")
+} else cat("Pendiente: completa las dos regresiones experimentales.\n")
 
 # 7.1. T5 · Calcular el intervalo del efecto por ti mismo
 
 # T5 · TU TURNO: calcula los dos límites, no copies los números impresos.
+# Inicialización suministrada. Cambia únicamente las dos líneas dentro de if.
 ic_inferior_rct <- ic_superior_rct <- NA_real_
 
 if (!is.null(res_rct)) {
@@ -325,21 +352,46 @@ if (!is.null(res_rct)) {
                      Limite_superior = ic_superior_rct))
 } else cat("Completa primero T4 para disponer del modelo experimental.\n")
 
+# Comprobación antes de interpretar
+
+# COMPROBACIÓN SUMINISTRADA. No escribas las respuestas en esta celda.
+# isTRUE(all.equal(...)) admite pequeñas diferencias de redondeo.
+# Comparamos cada cálculo manual con las tablas generadas por tus modelos.
+if (is.null(res_in) || is.null(res_rct)) {
+  cat("Completa primero los modelos de T2 y T4.\n")
+} else {
+  # c() reúne las cantidades que queremos contrastar en el mismo orden.
+  paso1 <- isTRUE(all.equal(c(media_inscritos, media_no_inscritos, diferencia_in),
+                            c(medias_in$media1, medias_in$media0, res_in$efecto[1])))
+  paso3 <- isTRUE(all.equal(c(media_tratamiento, media_comparacion, efecto_medias),
+                            c(medias_rct$media1, medias_rct$media0, res_rct$efecto[1])))
+  paso5 <- isTRUE(all.equal(c(ic_inferior_rct, ic_superior_rct),
+                            c(res_rct$li95[1], res_rct$ls95[1])))
+  # setequal() comprueba que están todos los regresores, en cualquier orden.
+  # attr(terms(...), "term.labels") recupera sus nombres en la fórmula.
+  paso2 <- setequal(attr(terms(modelo_in_simple), "term.labels"), "enrolled") &&
+    setequal(attr(terms(modelo_in_controles), "term.labels"), c("enrolled", controles))
+  paso4 <- setequal(attr(terms(modelo_rct_simple), "term.labels"), "treatment_locality") &&
+    setequal(attr(terms(modelo_rct_controles), "term.labels"), c("treatment_locality", controles))
+  # Si algo no coincide, vuelve a la tarea correspondiente y ejecuta desde allí.
+  correcto <- c(paso1, paso2, paso3, paso4, paso5)
+  print(data.frame(Tarea = paste0("T", 1:5), Coincide = ifelse(correcto, "Sí", "Revisar")))
+}
+
 # 8. Comparar resultados y formular una recomendación
 
 # TABLA SUMINISTRADA: reunimos resultados ya calculados; no estimamos un nuevo modelo.
 if (!is.null(res_in) && !is.null(res_rct)) {
   comparacion <- rbind(res_ad, res_in, res_rct)
   mostrar(comparacion[c("modelo", "N", "localidades", "efecto", "ee", "li95", "ls95")])
-} else cat("Pendiente: completa inscritos/no inscritos y la estimación experimental.
-")
+} else cat("Pendiente: completa inscritos/no inscritos y la estimación experimental.\n")
 
 # 8.1. Ver el efecto experimental y su incertidumbre
 
 # GRÁFICO SUMINISTRADO: se dibuja cuando los modelos de T4 están completados.
 if (!is.null(res_rct)) {
   # Guardamos las opciones gráficas y reservamos margen para los rótulos.
-  op <- par(mar = c(6.5, 8.5, 3.5, 1))
+  op <- par(mar = c(6.5, 8.5, 3.5, 1), bg = "white", fg = "#183449")
   limites <- range(c(res_rct$li95, res_rct$ls95, -10))
   plot(res_rct$efecto, c(2, 1), xlim = limites + c(-0.15, 0.15),
        ylim = c(0.5, 2.5), yaxt = "n", pch = c(16, 17), col = "#185B83",
@@ -351,12 +403,12 @@ if (!is.null(res_rct)) {
   # Las líneas horizontales son los intervalos; los puntos son las estimaciones.
   segments(res_rct$li95, c(2, 1), res_rct$ls95, c(2, 1), lwd = 2, col = "#185B83")
   points(res_rct$efecto, c(2, 1), pch = c(16, 17), col = "#185B83", cex = 1.2)
-  mtext("Hogares elegibles en seguimiento; errores agrupados por localidad.", side = 1,
+  mtext("Elegibles en seguimiento. IC agrupados por localidad. Línea discontinua en -10 USD.", side = 1,
         line = 5.0, cex = 0.8)
   par(op)
 } else cat("Pendiente: estima los dos modelos experimentales para ver el gráfico.\n")
 
-# 8.2. T6 · Ampliación opcional: efecto distinto de cero y reducción de al menos 10
+# 8.2. T6 · Ampliación opcional sobre el umbral de 10 dólares
 
 # La ampliación contrasta una reducción superior a 10, no simplemente un efecto distinto de cero.
 # T6 · TU TURNO (opcional): completa el contraste del umbral para el modelo experimental simple.

@@ -25,6 +25,6 @@ Capítulo 4, pp. 71–97 del manual de 2017 (páginas impresas).
 
 ## Presentación y preparación pendiente
 
-Notebook y script del piloto disponibles; presentación PDF pendiente.
+Cuaderno y script R disponibles. Trae la práctica terminada.
 
 La carpeta presentacion/ recibirá el PDF que se utilizará en esta sesión. Mientras no esté preparado, no se presenta una versión antigua como si fuera el material definitivo.

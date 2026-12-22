@@ -12,10 +12,10 @@ Consulta el [índice de las diez sesiones](sesiones/README.md). En cada carpeta 
 
 Para la primera clase, abre los [materiales de fundamentos](sesiones/01_2027-01-12_Fundamentos/README.md): las dos presentaciones revisadas, la hoja de trabajo de clase y el notebook R con seis expresiones que completar. Los datos de esos ejemplos son didácticos.
 
-Para la actividad HISP:
+Para la segunda clase, consulta la [hoja de trabajo de asignación aleatoria](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/practica/Enunciado_HISP.pdf) y prepara las [dos preguntas del capítulo 4](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/README.md). En clase sortearemos tres ofertas entre siete localidades y empezaremos la práctica de HISP.
 
 1. Lee el [enunciado de la actividad HISP](practicas/Actividad_HISP.md).
-2. Abre el [notebook piloto de asignación aleatoria en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb).
+2. Abre el [notebook de asignación aleatoria en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb).
 3. Guarda una copia en tu Drive, comprueba que el entorno es R y ejecuta las celdas desde el principio.
 4. Completa los cálculos y redacta una conclusión siguiendo la [guía de evaluación del programa](guia/Conclusiones_sobre_el_programa_HISP.md).
 
@@ -26,7 +26,7 @@ El notebook descarga los datos necesarios y prepara los paquetes. No necesitas i
 | Bloque | Lectura del manual | Material disponible |
 |---|---|---|
 | Fundamentos | Capítulo 3 | [Dos PDF revisados, ejemplos, notebook y script R](sesiones/01_2027-01-12_Fundamentos/README.md). |
-| Asignación aleatoria | Capítulo 4 | [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). Piloto en revisión. |
+| Asignación aleatoria | Capítulo 4 | [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). [Hoja de trabajo y lectura](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/README.md). |
 | Diferencias en diferencias | Capítulo 7 | Enunciado; notebook pendiente. |
 | Variables instrumentales | Capítulo 5 | Enunciado; notebook pendiente. |
 | Regresión discontinua | Capítulo 6 | Enunciado; notebook pendiente. |
@@ -49,12 +49,12 @@ Guarda tu trabajo en una copia propia. Las soluciones docentes se distribuirán 
 
 En fundamentos hay seis expresiones que completar, además de la interpretación del programa de salud.
 
-El notebook piloto de asignación aleatoria distingue código suministrado y tareas T1–T6. Debes escribir doce expresiones principales: seis cálculos de medias o diferencias, cuatro llamadas de regresión y los dos límites de un intervalo. El contraste del umbral es opcional. Las funciones auxiliares se proporcionan comentadas y no se piden como ejercicio de programación.
+El notebook de asignación aleatoria distingue código suministrado y tareas T1–T6. Debes escribir doce expresiones principales: seis cálculos de medias o diferencias, cuatro llamadas de regresión y los dos límites de un intervalo. El contraste del umbral es opcional. Las funciones auxiliares se proporcionan comentadas y no se piden como ejercicio de programación.
 
 [Script R del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.R).
 
-## Estado del piloto
+## Comprobación del cuaderno
 
-El piloto se ejecutó completo en R local y reproduce los análisis de referencia del manual. La comprobación dentro de una sesión autenticada de Colab sigue pendiente. Los enlaces permiten abrir el archivo preparado para R; antes de utilizarlo en clase se completará esa comprobación.
+El cuaderno se ejecutó completo en R local y reproduce los análisis de referencia del manual. La comprobación dentro de una sesión autenticada de Colab sigue pendiente. Los enlaces permiten abrir el archivo preparado para R; antes de utilizarlo en clase se completará esa comprobación.
 
 [Instrucciones para trabajar en Colab](guia/Como_trabajar_en_Colab.md).

@@ -1,4 +1,8 @@
-# Práctica de la sesión 02: Asignación aleatoria: método
+# Práctica de la sesión 2 · Asignación aleatoria
+
+[Hoja de trabajo para imprimir](Enunciado_HISP.pdf) · [Preparación individual y acceso a Colab](../README.md)
+
+El 19 de enero resolveremos el ejemplo antes-después y empezaremos T1 y T2. Termina en casa las doce expresiones de T1–T5 y la interpretación. T6 es opcional. Trae el cuaderno completo el 26 de enero.
 
 Marco del caso, datos y entrega: [actividad HISP completa](https://github.com/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/practicas/Actividad_HISP.md).
 
@@ -20,7 +24,7 @@ En este escenario, las localidades se asignan aleatoriamente al programa. En las
 
 ### Resultados para presentar
 
-Una tabla con las tres comparaciones, los dos modelos experimentales y una conclusión breve. Separa el cambio observado, la estimación causal defendida y la recomendación de política.
+Entrega el cuaderno ejecutado con los nombres, las respuestas, una tabla de las tres comparaciones con y sin controles, el gráfico y la recomendación. Separa el cambio observado, la estimación causal defendida y la recomendación de política.
 
 ### Conclusión sobre el programa de salud
 

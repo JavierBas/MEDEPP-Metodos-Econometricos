@@ -21,6 +21,8 @@ Para la segunda clase, consulta la [hoja de trabajo de asignación aleatoria](se
 
 El notebook descarga los datos necesarios y prepara los paquetes. No necesitas instalar R en tu ordenador.
 
+Para el 26 de enero, trae tu copia entregada y consulta la [guía de defensa y ficha individual](sesiones/03_2027-01-26_Asignacion_aleatoria_resultados/practica/Defensa_HISP.pdf). En la [sesión de resultados](sesiones/03_2027-01-26_Asignacion_aleatoria_resultados/README.md) defenderemos la evaluación de HISP y discutiremos si conviene ampliarlo.
+
 ## Bloques
 
 | Bloque | Lectura del manual | Material disponible |

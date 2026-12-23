@@ -1,4 +1,6 @@
-# Práctica de la sesión 03: Asignación aleatoria: resultados
+# Asignación aleatoria · Práctica que se defiende el 26 de enero
+
+Este es el enunciado de la práctica iniciada el día 19. Debe estar terminada antes de la sesión. Consulta la [guía de defensa y ficha individual](Defensa_HISP.pdf).
 
 Marco del caso, datos y entrega: [actividad HISP completa](https://github.com/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/practicas/Actividad_HISP.md).
 

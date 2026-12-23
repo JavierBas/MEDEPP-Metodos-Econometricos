@@ -26,7 +26,7 @@ El notebook descarga los datos necesarios y prepara los paquetes. No necesitas i
 | Bloque | Lectura del manual | Material disponible |
 |---|---|---|
 | Fundamentos | Capítulo 3 | [Dos PDF revisados, ejemplos, notebook y script R](sesiones/01_2027-01-12_Fundamentos/README.md). |
-| Asignación aleatoria | Capítulo 4 | [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). [Hoja de trabajo y lectura](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/README.md). |
+| Asignación aleatoria | Capítulo 4 | [Presentación en PDF](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/presentacion/Asignacion_aleatoria.pdf) · [Notebook del alumno](notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/notebooks/01_Asignacion_aleatoria/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb). [Hoja de trabajo y lectura](sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/README.md). |
 | Diferencias en diferencias | Capítulo 7 | Enunciado; notebook pendiente. |
 | Variables instrumentales | Capítulo 5 | Enunciado; notebook pendiente. |
 | Regresión discontinua | Capítulo 6 | Enunciado; notebook pendiente. |

@@ -2,7 +2,7 @@
 
 **Martes 19 de enero de 2027, de 10:00 a 12:00.** ¿Qué habrían gastado en salud los hogares elegibles de HISP si su localidad no hubiera recibido la oferta del seguro?
 
-[Hoja de trabajo en PDF](practica/Enunciado_HISP.pdf) · [Abrir el cuaderno en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/practica/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Descargar el cuaderno](practica/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Script R comentado](practica/HISP_01_asignacion_aleatoria_ALUMNOS.R)
+[Presentación de clase en PDF](presentacion/Asignacion_aleatoria.pdf) · [Hoja de trabajo en PDF](practica/Enunciado_HISP.pdf) · [Abrir el cuaderno en Colab](https://colab.research.google.com/github/JavierBas/MEDEPP-Metodos-Econometricos/blob/main/sesiones/02_2027-01-19_Asignacion_aleatoria_metodo/practica/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Descargar el cuaderno](practica/HISP_01_asignacion_aleatoria_ALUMNOS.ipynb) · [Script R comentado](practica/HISP_01_asignacion_aleatoria_ALUMNOS.R)
 
 ## Antes de la clase
 
@@ -26,5 +26,3 @@ Completa T1–T5 en tu copia. Hay doce expresiones de R que debes escribir. T6 e
 Entrega el cuaderno ejecutado con nombres, respuestas, tabla de los tres métodos con y sin controles, gráfico y recomendación. Trae tu copia terminada. La siguiente clase se dedicará a la defensa, la discusión y el quiz individual. Cada integrante debe poder explicar una línea de código y una conclusión.
 
 [Enunciado en texto](practica/Enunciado_HISP.md) · [Guía para redactar la recomendación](practica/Guia_conclusiones_HISP.md)
-
-La presentación del profesor está en revisión.
